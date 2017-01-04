@@ -1,10 +1,10 @@
 # Tasks and notes
 
 ## Infowerkstatt:
-- Erste Zwischenpräsentation: 17 Jan
-- Zweite Zwischenpräsentation: 24 Jan
-- Poster: 26 Jan
-- Postermesse: 6 Feb
+- Erste Zwischenpräsentation abgeben: 17. Jan., 10 Uhr
+- Zweite Zwischenpräsentation: 24. Jan., 10 Uhr
+- Poster: 26. Jan., Mitternacht
+- Postermesse/Endpräsentation: 6. Feb.
 
 ## Github:
 - minigame wiki guide: "how to create minigame from template class" or something (assigned: DW)
