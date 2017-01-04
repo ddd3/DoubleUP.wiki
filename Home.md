@@ -62,6 +62,7 @@
 - end screen with overall results, top player/top 3 players
 - minigame interface design: top bar (progress), middle part (current minigame), bottom bar (indication games played and total)
 	- e.g.: top 10%, bottom 10% and rest of screen height goes to minigame
+- launcher icon
 - credits?
 
 ## Rendering:
