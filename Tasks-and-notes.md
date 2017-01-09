@@ -1,5 +1,3 @@
-# Tasks and notes
-
 ## Infowerkstatt:
 - Erste Zwischenpräsentation abgeben: 17. Jan., 10 Uhr
 - Zweite Zwischenpräsentation: 24. Jan., 10 Uhr
