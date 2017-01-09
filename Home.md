@@ -43,7 +43,7 @@
 - all minigames should feature similar color palettes, characteristics (e.g. not mixing cellshading, clipart graphics and 3D reflection renders, five different shades of green)
 - bitmap font used in all screens and minigames, a lot of free ones available
 - all graphics in public domain, free license or useable in non-commercial products?
-- title and start screen combined?
+- handle buttons on startscreen: highscore, info (?), help (?)
 - lobby: support back key on desktop and android for leaving lobby if players or host can't be found
 - host/server settings (design and implementation):
 	- num of minigames to play, or time to play in total
@@ -75,6 +75,7 @@
 - scene2d.ui and tables
 
 ## Minigames:
+- game dynamics idea regarding the game name, DoubleUp: every player can activate doubleup-button once a session, could double minigame speed or half remaining time
 - title of minigame or task needs to be visible to player: collect red coins, click correct button, etc.
 	- design: right after transition or part of transition?
 	- design: popup while actual minigame is grey in background?
