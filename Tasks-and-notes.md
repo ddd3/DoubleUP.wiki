@@ -7,8 +7,6 @@
 ## Github:
 - recreate this todo via bugs/issue list?
 - assign tasks to todo items
-- transition of prototype repo, branch or clone
-- all team members should have github account
 - upload graphics and sound files to github main repo
 - upload presentation files to github main repo
 - split this doc into multiple wiki pages?
