@@ -5,7 +5,6 @@
 - Postermesse/Endpräsentation: 6. Feb.
 
 ## Github:
-- minigame wiki guide: "how to create minigame from template class" or something (assigned: DW)
 - recreate this todo via bugs/issue list?
 - assign tasks to todo items
 - transition of prototype repo, branch or clone
