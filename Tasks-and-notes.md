@@ -1,7 +1,6 @@
 ## Infowerkstatt:
-- Erste Zwischenpräsentation abgeben: 17. Jan., 10 Uhr
-- Zweite Zwischenpräsentation: 24. Jan., 10 Uhr
-- Poster: 26. Jan., Mitternacht
+- Zweite Zwischenpräsentation abgeben: 24. Jan., 10 Uhr (Sebastian)
+- Poster abgeben und präsentieren: 26. Jan., Mitternacht (Jialun?)
 - Postermesse/Endpräsentation: 6. Feb.
 
 ## Github:
