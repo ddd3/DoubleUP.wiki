@@ -48,7 +48,7 @@
 	- navigate ball through obstacle course via android sensors
 	- luck based game, guessing game
 	- flappy bird clone
-        - multiple button panel, click on button flips that very button as well as all adjecent ones, goal is to flip all buttons upside down
+	- multiple button panel, click on button flips that very button as well as all adjecent ones, goal is to flip all buttons upside down
 
 ## Networking:
 - handle mutliple server hosts better?
